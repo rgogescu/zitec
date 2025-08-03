@@ -1,0 +1,32 @@
+{
+  "products": {
+    "validProduct": "Hero Hoodie",
+    "invalidProduct": "NonExistentProductBlaBla"
+  },
+  "shippingData": {
+    "valid": {
+      "email": "test@example.com",
+      "firstName": "John",
+      "lastName": "Doe",
+      "company": "Test Company",
+      "streetAddress": "123 Test Street",
+      "city": "New York",
+      "state": "43",
+      "zipCode": "10001",
+      "country": "US",
+      "phone": "555-123-4567"
+    },
+    "invalid": {
+      "email": "test@example.com",
+      "firstName": "John",
+      "lastName": "Doe",
+      "company": "Test Company",
+      "streetAddress": " ",
+      "city": "New York",
+      "state": "43",
+      "zipCode": "10001",
+      "country": "US",
+      "phone": "555-123-4567"
+    }
+  }
+} 
